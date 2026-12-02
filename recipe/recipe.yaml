@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.7.1"
+  version: "0.8.0"
 
 package:
   name: a2ui-core
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/a2ui-core/a2ui_core-${{ version }}.tar.gz
-  sha256: 796b65007cb2ae7e45823503003216afca397beeb0a21aac5c5c82fe4f674a71
+  sha256: 9346633aa0e185dc2f58d1502c3aef62e1e51324440c796f98b539d6583c2e27
 
 build:
   number: 0

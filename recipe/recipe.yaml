@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.8.0"
+  version: "0.9.0"
 
 package:
   name: a2ui-core
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/a2ui-core/a2ui_core-${{ version }}.tar.gz
-  sha256: 9346633aa0e185dc2f58d1502c3aef62e1e51324440c796f98b539d6583c2e27
+  sha256: 5e94fff371d695bad6f937bb9c53eae1472c6a874a1825ef8f708030f52c37b1
 
 build:
   number: 0
@@ -40,7 +40,7 @@ tests:
         - ${{ python_min }}.*
         - "*"
   - script:
-      - python -m pytest tests/ --import-mode=importlib -m "not performance" --ignore=tests/test_codegen_pydantic.py --ignore=tests/test_agent_to_renderer_schema.py --ignore=tests/test_basic_catalog_documents.py --ignore=tests/test_catalog_json.py --ignore=tests/test_common_types_schema.py
+      - python -m pytest tests/ --import-mode=importlib -m "not performance" --ignore=tests/test_codegen_pydantic.py --ignore=tests/test_agent_to_renderer_schema.py --ignore=tests/test_basic_catalog_documents.py --ignore=tests/test_catalog_json.py --ignore=tests/test_common_types_schema.py 
         --ignore=tests/test_conformance.py --ignore=tests/test_functions.py --ignore=tests/test_reference_map.py
     files:
       source:

@@ -40,7 +40,7 @@ tests:
         - ${{ python_min }}.*
         - "*"
   - script:
-      - python -m pytest tests/ --import-mode=importlib -m "not performance" --ignore=tests/test_codegen_pydantic.py --ignore=tests/test_agent_to_renderer_schema.py --ignore=tests/test_basic_catalog_documents.py --ignore=tests/test_catalog_json.py --ignore=tests/test_common_types_schema.py 
+      - python -m pytest tests/ --import-mode=importlib -m "not performance" --ignore=tests/test_codegen_pydantic.py --ignore=tests/test_agent_to_renderer_schema.py --ignore=tests/test_basic_catalog_documents.py --ignore=tests/test_catalog_json.py --ignore=tests/test_common_types_schema.py
         --ignore=tests/test_conformance.py --ignore=tests/test_functions.py --ignore=tests/test_reference_map.py
     files:
       source:
@@ -49,6 +49,7 @@ tests:
       run:
         - pytest
         - pytest-asyncio
+        - pyyaml
 
 about:
   homepage: https://a2ui.org/
